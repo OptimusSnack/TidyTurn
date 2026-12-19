@@ -1,0 +1,306 @@
+[
+  {
+    "id": "wk-kitchen-surfaces",
+    "name": "Wipe kitchen surfaces",
+    "details": "Wipe kitchen counters, stovetop, sink & exterior appliances",
+    "area": "Kitchen",
+    "minutes": 25,
+    "priority": "must",
+    "enabled": true,
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "wk-bathroom-core",
+    "name": "Clean the bathroom",
+    "details": "Clean bathroom toilet, sink, mirror, counter & shower/tub",
+    "area": "Bathroom",
+    "minutes": 30,
+    "priority": "must",
+    "enabled": true,
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "wk-vacuum-floors",
+    "name": "Vacuum rugs and floors",
+    "details": "Vacuum all rugs, carpets & high-traffic floors",
+    "area": "Common Areas",
+    "minutes": 20,
+    "priority": "must",
+    "enabled": true,
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "wk-mop-hard-floors",
+    "name": "Sweep and mop hard floors",
+    "details": "Sweep & mop kitchen, bathroom & entryway hard floors",
+    "area": "Common Areas",
+    "minutes": 20,
+    "priority": "must",
+    "enabled": true,
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "wk-bedding-towels",
+    "name": "Change bedding and towels",
+    "details": "Strip, wash & replace bed sheets and bathroom towels",
+    "area": "Bedroom & Laundry",
+    "minutes": 15,
+    "priority": "must",
+    "enabled": true,
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "wk-trash-fridge-audit",
+    "name": "Bins and fridge check",
+    "details": "Clear expired fridge food, take out trash/recycling & reline bins",
+    "area": "Kitchen",
+    "minutes": 10,
+    "priority": "must",
+    "enabled": true,
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "wk-dust-surfaces",
+    "name": "Dust shelves and tables",
+    "details": "Dust living room, bedroom tables, shelves & TV console",
+    "area": "Common Areas",
+    "minutes": 15,
+    "priority": "optional",
+    "enabled": true,
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "wk-entry-clutter-reset",
+    "name": "Reset the entryway",
+    "details": "Reset entryway shoes, mail pile & shared living-room surfaces",
+    "area": "Entryway & Living",
+    "minutes": 10,
+    "priority": "optional",
+    "enabled": true,
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "wk-mirrors-glass-touchup",
+    "name": "Spot-clean glass and mirrors",
+    "details": "Spot-clean glass doors, hallway mirrors & light switches/handles",
+    "area": "Common Areas",
+    "minutes": 5,
+    "priority": "optional",
+    "enabled": true,
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "mo-fridge-interior",
+    "name": "Wipe the fridge inside",
+    "details": "Wipe interior refrigerator shelves, drawers & door seals",
+    "area": "Kitchen",
+    "minutes": 25,
+    "priority": "must",
+    "enabled": true,
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 4,
+      "phase": 0
+    }
+  },
+  {
+    "id": "mo-appliances-descale",
+    "name": "Clean the appliance filters",
+    "details": "Run cleaning cycle on dishwasher & washing machine; clean filters",
+    "area": "Kitchen & Laundry",
+    "minutes": 15,
+    "priority": "must",
+    "enabled": true,
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 4,
+      "phase": 1
+    }
+  },
+  {
+    "id": "mo-cabinets-microwave",
+    "name": "Microwave and cabinet fronts",
+    "details": "Deep-clean microwave interior & wipe kitchen cabinet fronts/handles",
+    "area": "Kitchen",
+    "minutes": 20,
+    "priority": "must",
+    "enabled": true,
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 4,
+      "phase": 2
+    }
+  },
+  {
+    "id": "mo-vacuum-furniture-edges",
+    "name": "Vacuum sofa and edges",
+    "details": "Vacuum sofa/upholstery, baseboards & clean vacuum canister/filter",
+    "area": "Common Areas",
+    "minutes": 20,
+    "priority": "must",
+    "enabled": true,
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 4,
+      "phase": 3
+    }
+  },
+  {
+    "id": "mo-blinds-fixtures",
+    "name": "Dust blinds and fixtures",
+    "details": "Dust window blinds, ceiling fans, vents & light fixtures",
+    "area": "Common Areas",
+    "minutes": 15,
+    "priority": "optional",
+    "enabled": true,
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 4,
+      "phase": 0
+    }
+  },
+  {
+    "id": "mo-bath-mats-throws",
+    "name": "Wash mats and throws",
+    "details": "Wash bath mats, throw blankets & shower caddy/soap trays",
+    "area": "Bathroom & Laundry",
+    "minutes": 15,
+    "priority": "optional",
+    "enabled": true,
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 4,
+      "phase": 3
+    }
+  },
+  {
+    "id": "qt-hvac-range-filters",
+    "name": "Swap the air and hood filters",
+    "details": "Replace HVAC air filter & degrease range hood filter",
+    "area": "Utility & Kitchen",
+    "minutes": 15,
+    "priority": "must",
+    "enabled": true,
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 12,
+      "phase": 1
+    }
+  },
+  {
+    "id": "qt-shower-curtain-grout",
+    "name": "Shower liner and grout",
+    "details": "Wash/replace shower curtain liner & scrub bathroom grout/drains",
+    "area": "Bathroom",
+    "minutes": 25,
+    "priority": "must",
+    "enabled": true,
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 12,
+      "phase": 6
+    }
+  },
+  {
+    "id": "qt-oven-deep-clean",
+    "name": "Deep-clean the oven",
+    "details": "Deep-clean oven interior, racks & oven door glass",
+    "area": "Kitchen",
+    "minutes": 30,
+    "priority": "must",
+    "enabled": true,
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 12,
+      "phase": 5
+    }
+  },
+  {
+    "id": "qt-pillows-mattress-pad",
+    "name": "Wash pillows and mattress pad",
+    "details": "Wash bed pillows & mattress protector; vacuum mattress surface",
+    "area": "Bedroom",
+    "minutes": 20,
+    "priority": "optional",
+    "enabled": true,
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 12,
+      "phase": 10
+    }
+  },
+  {
+    "id": "sa-windows-screens",
+    "name": "Wash windows and screens",
+    "details": "Wash interior windows, sills & vacuum/rinse window screens",
+    "area": "Common Areas",
+    "minutes": 30,
+    "priority": "optional",
+    "enabled": true,
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 24,
+      "phase": 9
+    }
+  },
+  {
+    "id": "sa-freezer-pantry-reset",
+    "name": "Freezer and pantry reset",
+    "details": "Empty & wipe freezer and pantry shelves; purge expired staples",
+    "area": "Kitchen",
+    "minutes": 25,
+    "priority": "must",
+    "enabled": true,
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 24,
+      "phase": 2
+    }
+  },
+  {
+    "id": "sa-under-furniture-closets",
+    "name": "Under furniture and closets",
+    "details": "Move light furniture to vacuum underneath & wipe closet shelves",
+    "area": "Bedroom & Living",
+    "minutes": 25,
+    "priority": "optional",
+    "enabled": true,
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 24,
+      "phase": 21
+    }
+  },
+  {
+    "id": "sa-curtains-mattress-rotate",
+    "name": "Curtains and mattress turn",
+    "details": "Launder/steam curtains & rotate mattress 180 degrees",
+    "area": "Bedroom & Living",
+    "minutes": 20,
+    "priority": "optional",
+    "enabled": true,
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 24,
+      "phase": 14
+    }
+  }
+]

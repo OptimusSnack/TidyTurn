@@ -1,0 +1,6 @@
+data
+.env*
+REPORT.md
+tests
+__pycache__
+*.pyc

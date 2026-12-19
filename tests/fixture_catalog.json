@@ -1,0 +1,292 @@
+[
+  {
+    "id": "kitchen-counters",
+    "name": "Wipe counters, stove and table",
+    "area": "Kitchen",
+    "minutes": 15,
+    "priority": "must",
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "kitchen-sink",
+    "name": "Scrub sink and run dishwasher",
+    "area": "Kitchen",
+    "minutes": 10,
+    "priority": "must",
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "kitchen-fridge",
+    "name": "Clear out old food from fridge",
+    "area": "Kitchen",
+    "minutes": 10,
+    "priority": "optional",
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "bathroom-fixtures",
+    "name": "Clean toilet, sink and shower",
+    "area": "Bathroom",
+    "minutes": 25,
+    "priority": "must",
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "bathroom-mirror",
+    "name": "Wipe mirror and counters",
+    "area": "Bathroom",
+    "minutes": 5,
+    "priority": "optional",
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "bathroom-towels",
+    "name": "Change towels and bath mat",
+    "area": "Bathroom",
+    "minutes": 5,
+    "priority": "optional",
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "beds",
+    "name": "Change bed sheets",
+    "area": "Bedroom",
+    "minutes": 15,
+    "priority": "must",
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "floors",
+    "name": "Vacuum floors and rugs",
+    "area": "Around the home",
+    "minutes": 25,
+    "priority": "must",
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "mop",
+    "name": "Mop hard floors",
+    "area": "Around the home",
+    "minutes": 20,
+    "priority": "must",
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "trash",
+    "name": "Empty bins and take out recycling",
+    "area": "Around the home",
+    "minutes": 10,
+    "priority": "must",
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "surfaces",
+    "name": "Dust shelves and wipe door handles",
+    "area": "Around the home",
+    "minutes": 10,
+    "priority": "optional",
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "laundry",
+    "name": "Wash, dry and fold laundry",
+    "area": "Laundry",
+    "minutes": 20,
+    "priority": "optional",
+    "frequency": {
+      "type": "weekly"
+    }
+  },
+  {
+    "id": "grout",
+    "name": "Scrub shower grout and descale shower head",
+    "area": "Bathroom",
+    "minutes": 30,
+    "priority": "optional",
+    "frequency": {
+      "type": "monthly"
+    }
+  },
+  {
+    "id": "appliance-wipe",
+    "name": "Wipe fridge exterior and small appliances",
+    "area": "Kitchen",
+    "minutes": 15,
+    "priority": "optional",
+    "frequency": {
+      "type": "monthly"
+    }
+  },
+  {
+    "id": "skirting",
+    "name": "Dust skirting boards and window sills",
+    "area": "Around the home",
+    "minutes": 20,
+    "priority": "optional",
+    "frequency": {
+      "type": "monthly"
+    }
+  },
+  {
+    "id": "cabinets",
+    "name": "Wipe cabinet fronts and handles",
+    "area": "Kitchen",
+    "minutes": 15,
+    "priority": "optional",
+    "frequency": {
+      "type": "monthly"
+    }
+  },
+  {
+    "id": "plants",
+    "name": "Water and wipe plant leaves",
+    "area": "Around the home",
+    "minutes": 10,
+    "priority": "optional",
+    "frequency": {
+      "type": "monthly"
+    }
+  },
+  {
+    "id": "oven",
+    "name": "Deep clean oven and hood filter",
+    "area": "Kitchen",
+    "minutes": 45,
+    "priority": "must",
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 8,
+      "phase": 0
+    }
+  },
+  {
+    "id": "windows",
+    "name": "Wash windows inside and out",
+    "area": "Around the home",
+    "minutes": 40,
+    "priority": "optional",
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 8,
+      "phase": 1
+    }
+  },
+  {
+    "id": "under-furniture",
+    "name": "Vacuum under beds and sofas",
+    "area": "Around the home",
+    "minutes": 20,
+    "priority": "optional",
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 8,
+      "phase": 2
+    }
+  },
+  {
+    "id": "curtains",
+    "name": "Dust blinds, curtains and light fittings",
+    "area": "Around the home",
+    "minutes": 25,
+    "priority": "optional",
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 8,
+      "phase": 3
+    }
+  },
+  {
+    "id": "pantry",
+    "name": "Check pantry for expired food",
+    "area": "Kitchen",
+    "minutes": 15,
+    "priority": "optional",
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 8,
+      "phase": 4
+    }
+  },
+  {
+    "id": "drains",
+    "name": "Clear sink and shower drains",
+    "area": "Bathroom",
+    "minutes": 15,
+    "priority": "optional",
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 8,
+      "phase": 5
+    }
+  },
+  {
+    "id": "linens",
+    "name": "Wash cushions, throws and bath mats",
+    "area": "Laundry",
+    "minutes": 20,
+    "priority": "optional",
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 8,
+      "phase": 6
+    }
+  },
+  {
+    "id": "dishwasher",
+    "name": "Clean dishwasher filter and seal",
+    "area": "Kitchen",
+    "minutes": 10,
+    "priority": "optional",
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 8,
+      "phase": 7
+    }
+  },
+  {
+    "id": "bathroom-deep",
+    "name": "Deep clean bathroom tiles and vents",
+    "area": "Bathroom",
+    "minutes": 30,
+    "priority": "must",
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 16,
+      "phase": 4
+    }
+  },
+  {
+    "id": "bedroom-deep",
+    "name": "Vacuum mattress and rotate it",
+    "area": "Bedroom",
+    "minutes": 20,
+    "priority": "must",
+    "frequency": {
+      "type": "every_n_weeks",
+      "weeks": 16,
+      "phase": 12
+    }
+  }
+]

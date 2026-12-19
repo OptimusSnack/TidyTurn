@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>TidyTurn</title>
+<link rel="icon" href="/mark.svg">
+<link rel="preload" href="/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a href="#weekend" class="brand"><img src="/mark.svg" alt="" width="38" height="38">TidyTurn</a>
+    <nav aria-label="Main">
+      <a href="#weekend" id="home" aria-current="page"><svg class="ic" aria-hidden="true"><use href="/icons.svg#calendar"/></svg>Weekend</a>
+      <a href="#catalog" id="catalog-btn"><svg class="ic" aria-hidden="true"><use href="/icons.svg#book"/></svg>Chore catalog</a>
+    </nav>
+    <button id="settings-btn" aria-haspopup="dialog" aria-label="Settings" disabled><svg class="ic" aria-hidden="true"><use href="/icons.svg#gear"/></svg><span>Settings</span></button>
+  </div>
+</header>
+<main class="wrap">
+  <div class="error" id="error" role="alert" hidden><span></span><button id="retry">Try again</button></div>
+  <section id="weekend" aria-labelledby="weekend-title">
+    <div class="hero">
+      <div>
+        <h1 id="weekend-title" tabindex="-1">This weekend</h1>
+        <div class="dates">
+          <button id="prev" class="circle" aria-label="Previous weekend" disabled><svg class="ic" aria-hidden="true"><use href="/icons.svg#left"/></svg></button>
+          <span id="weekend-dates" aria-live="polite"></span>
+          <button id="next" class="circle" aria-label="Next weekend" disabled><svg class="ic" aria-hidden="true"><use href="/icons.svg#right"/></svg></button>
+          <button id="today" hidden>This weekend</button>
+        </div>
+      </div>
+      <img src="/weekend.webp" alt="" width="2135" height="737" fetchpriority="high">
+    </div>
+    <div class="toolbar">
+      <div id="who" class="who" role="group" aria-label="Whose list"></div>
+      <label class="filter">
+        <svg class="ic" aria-hidden="true"><use href="/icons.svg#sliders"/></svg>
+        <span id="filter-label">All chores</span>
+        <svg class="ic" aria-hidden="true"><use href="/icons.svg#down"/></svg>
+        <select id="filter" aria-label="Filter chores">
+          <option value="all">All chores</option><option value="todo">To do</option><option value="done">Completed</option>
+          <option value="must">Must do</option><option value="optional">Optional</option>
+        </select>
+      </label>
+      <button class="primary" id="add" disabled><svg class="ic" aria-hidden="true"><use href="/icons.svg#plus"/></svg>Add chore</button>
+    </div>
+    <p class="notice" id="over-notice" hidden></p>
+    <div id="lists" class="lists" aria-busy="true"><div class="skeleton"></div><div class="skeleton"></div></div>
+  </section>
+  <section id="catalog-panel" hidden aria-labelledby="catalog-title">
+    <div class="catalog-head">
+      <div><h1 id="catalog-title" tabindex="-1">Chore catalog</h1>
+      <p class="hint">Save changes to update the schedule. Completed chores stay checked.</p></div>
+      <button class="primary" id="catalog-add"><svg class="ic" aria-hidden="true"><use href="/icons.svg#plus"/></svg>Add chore</button>
+    </div>
+    <div class="catalog-tools">
+      <label class="search"><svg class="ic" aria-hidden="true"><use href="/icons.svg#search"/></svg>
+        <input type="search" id="query" aria-label="Search chores or areas" placeholder="Search chores or areas"></label>
+      <select id="category" aria-label="Filter catalog"><option value="all">All chores</option><option value="must">Must do</option><option value="optional">Optional</option><option value="once">One-time</option><option value="repeat">Recurring</option><option value="paused">Paused</option></select>
+      <select id="sort" aria-label="Sort catalog"><option value="default">Original order</option><option value="name">Name A–Z</option><option value="area">By area</option><option value="minutes">Longest first</option></select>
+      <span id="matches" role="status"></span>
+    </div>
+    <div id="catalog-rows"></div>
+    <footer>
+      <button id="catalog-json">Copy or paste JSON</button><button id="catalog-reset">Restore starter list</button>
+    </footer>
+    <div id="save-bar" hidden>
+      <p class="error" id="catalog-error" role="alert" tabindex="-1" hidden></p>
+      <span>Unsaved changes</span><button id="catalog-cancel" class="secondary">Cancel</button><button id="catalog-save" class="primary">Save changes</button>
+    </div>
+  </section>
+</main>
+<dialog id="editor" aria-labelledby="editor-title">
+  <form id="edit-form">
+    <h2 id="editor-title">Add chore</h2>
+    <label>Chore name<input id="task-name" required maxlength="80" placeholder="e.g. Water the plants" autofocus></label>
+    <div class="fields area">
+      <label>Area<input id="area" list="areas" maxlength="40" placeholder="Around the home"></label>
+      <datalist id="areas"></datalist>
+      <label>Minutes<input id="minutes" required type="number" min="1" max="480"></label>
+    </div>
+    <div class="fields">
+      <label>Priority<select id="priority"><option value="must">Must do</option><option value="optional">Optional</option></select></label>
+      <label>Schedule<select id="type"><option value="once">One-time</option><option value="weekly">Every weekend</option><option value="every_n_weeks">Every N weeks</option><option value="monthly">Once a month</option></select></label>
+    </div>
+    <div id="one-time" class="fields">
+      <label>Weekend of<input id="saturday" type="date" required min="2024-01-06" max="9999-12-25" step="7"></label>
+      <label>Assigned to<select id="owner"></select></label>
+    </div>
+    <div id="interval" class="fields" hidden>
+      <label>Every (weeks)<input type="number" id="weeks" min="2" max="52" required></label>
+      <label>Phase<input type="number" id="phase" min="0" required></label>
+    </div>
+    <p class="hint" id="rule"></p>
+    <label>Instructions (optional)<textarea id="details" maxlength="600" rows="3" placeholder="What needs doing?"></textarea></label>
+    <label id="enabled-label"><input type="checkbox" id="enabled"> Include in schedule</label>
+    <p class="error" id="edit-error" role="alert" hidden></p>
+    <menu><button type="button" class="secondary" data-close>Cancel</button><button class="primary" id="apply">Add chore</button></menu>
+  </form>
+</dialog>
+<dialog id="settings" aria-labelledby="settings-title">
+  <form id="settings-form">
+    <h2 id="settings-title">Settings</h2>
+    <div id="profiles"></div>
+    <h3>Weekend time target</h3>
+    <p class="hint">Minutes of must-do chores per person, including carryovers.</p>
+    <div class="fields">
+      <label>Minimum minutes<input id="budget-min" type="number" min="5" max="1000" required></label>
+      <label>Maximum minutes<input id="budget-max" type="number" min="5" max="1000" required></label>
+    </div>
+    <p class="hint">TidyTurn saves your household data on this computer.</p>
+    <p class="error" id="settings-error" role="alert" hidden></p>
+    <menu><button type="button" class="secondary" data-close>Cancel</button><button class="primary">Save settings</button></menu>
+  </form>
+</dialog>
+<dialog id="json-dialog" aria-labelledby="json-title">
+  <form id="json-form">
+    <h2 id="json-title">Catalog JSON</h2>
+    <p class="hint">Copy the current list or paste a replacement. Saving replaces all chores, including one-time chores.</p>
+    <textarea id="catalog-text" aria-label="Catalog JSON" spellcheck="false" rows="14"></textarea>
+    <p class="error" id="json-error" role="alert" hidden></p>
+    <menu><button type="button" class="secondary" data-close>Cancel</button><button class="primary">Save list</button></menu>
+  </form>
+</dialog>
+<dialog id="confirm" aria-labelledby="confirm-title" aria-describedby="confirm-text">
+  <form method="dialog">
+    <h2 id="confirm-title"></h2><p id="confirm-text"></p>
+    <menu><button class="secondary" value="cancel" autofocus>Cancel</button><button class="danger" value="yes" id="confirm-action"></button></menu>
+  </form>
+</dialog>
+<div id="toast" role="status"></div>
+<div id="updates" class="sr" role="status"></div>
+</body>
+</html>
